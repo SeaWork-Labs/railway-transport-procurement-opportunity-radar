@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "铁路运输招投标采购机会雷达"
+display_name_en: "Railway Transport Tender & Procurement Opportunity Radar"
+short_description: "发现铁路运输服务的招投标采购机会线索，按公告原文核验。"
+description: "发现铁路运输服务领域的招投标采购机会线索：铁路旅客运输、货物运输、铁路物流与货运代理、中欧班列与国际联运、行包快运、集装箱与冷链运输、大件与危险品运输、多式联运、站车与客运服务、运输组织与调度服务外包；按公告原文核验采购主体、运输服务类别、运输通道或线路、运量与班次口径、服务期限、金额口径与关键时间；默认全国近30个自然日第1页，分析默认近6个月有限样本，排除铁路工程建设、机车车辆购置、铁路专用线建设、城市轨道交通、港口码头、机场场道及铁路仅作背景的项目。"
+default_prompt: "使用 $railway-transport-procurement-opportunity-radar 查询铁路运输服务的招投标采购机会，默认全国近30个自然日第1页，按公告原文核验采购主体、运输服务类别与关键时间。"
+examples_zh:
+  - "查全国近30天铁路运输服务招投标公告，先看第1页。"
+  - "查铁路货运代理、中欧班列国际联运、行包快运与站车服务项目，区分运输服务、工程与货物。"
+  - "分析近6个月铁路运输公告的地区、运输服务类别和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide railway transport service tender notices from the past 30 days, starting with page one."
+  - "Find rail freight forwarding, China-Europe block train, parcel express and station service projects, separating transport services, works and goods."
+  - "Analyze the regional, transport-service-category and procurement-stage distribution of railway transport notices over six months, stating the sample scope."
+interface:
+  display_name: "铁路运输招投标采购机会雷达"
+  short_description: "发现铁路运输服务的招投标采购机会线索，按公告原文核验。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $railway-transport-procurement-opportunity-radar 查找铁路运输服务的招投标采购机会。"
